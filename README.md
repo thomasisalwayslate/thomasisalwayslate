@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="58%">
-      <pre>thomas · 27 · software engineer
+      <pre>thomas · 27 · ai engineer & researcher
 ------------------------------------------------------
 i make lots of things: apps, games, small devices and
 tools. usually something i want to use myself, or an
