@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="58%">
-      <pre>thomas · 27 · ai engineer
+      <pre>thomasisalwayslate · independent ai researcher
 ------------------------------------------------------
 i build systems around what matters to me: minimalism,
 security and control. software made by a user, for
